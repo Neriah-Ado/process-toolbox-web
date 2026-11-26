@@ -1,6 +1,9 @@
 # process-toolbox-web
 
-[工艺工具箱 Process Toolbox](https://github.com/Neriah-Ado/process-toolbox)（私有仓库）的**网页发布仓库**：刻蚀选择比计算器 + 工艺实验设计器（DOE）。
+[工艺工具箱 Process Toolbox](https://github.com/Neriah-Ado/process-toolbox)（私有仓库）的**自动生成网页发布镜像**：刻蚀选择比计算器 + 工艺实验设计器（DOE）。
+
+> [!IMPORTANT]
+> 本仓库不是源码仓库，**禁止手工修改页面文件**。唯一源码位于私有仓库 `process-toolbox/web/`，由 `.github/workflows/sync-web.yml` 自动同步。需要修改时请更改源码仓库并等待同步完成。
 
 ## 在线访问
 
